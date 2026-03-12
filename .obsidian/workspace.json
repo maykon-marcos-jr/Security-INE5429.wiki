@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "_Sidebar"
             }
           }
         ]
@@ -103,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 282.5026054382324,
-    "collapsed": true
+    "width": 282.5026054382324
   },
   "right": {
     "id": "aabf8093ce1cceb5",
@@ -139,13 +138,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of _Sidebar"
             }
           },
           {
@@ -195,6 +194,22 @@
   },
   "active": "dfa2091650f98f10",
   "lastOpenFiles": [
+    "Auth-Protocols/Public-Key-Infrastructure.md",
+    "_Sidebar.md",
+    "Home.md",
+    "Philosophy",
+    "Philosophy/Security-Notions.md",
+    "Philosophy/Security-Tests.md",
+    "Testes.md",
+    "Auth-Protocols/Cryptographic-Protocols.md",
+    "Security-Notions",
+    "Applications",
+    "Operating-Systems",
+    "Computer-Networks",
+    "Cryptography",
+    "Auth-Protocols",
+    "Secure-Programming.md",
+    "App-Security.md",
     "Science/Computation/Machine-Learning.md",
     "Science/Computation/Computer-Vision.md",
     "Science/Computation/Backpropagation.md",
@@ -211,16 +226,6 @@
     "Psicology/Decision-Making.md",
     "Pre-Frontal-Cortex.md",
     "Glia-Cells.md",
-    "Mirror-Neurons.md",
-    "Multitasking.md",
-    "Psicology/Limbic-System.md",
-    "Psicology/Grieve-Phases.md",
-    "Psicology/Productivity.md",
-    "Psicology/Motivation.md",
-    "Psicology/Love.md",
-    "Psicology/Learning.md",
-    "Psicology/Psychology.md",
-    "Psicology/TPN.md",
     "tmp/images/000001.jpg",
     "tmp/images/000004.jpg",
     "tmp/images/000011.jpg",
@@ -233,13 +238,6 @@
     "tmp/images/000009.jpg",
     "tmp/images",
     "tmp/metadata.opf",
-    "tmp/oregairu-11.txtz",
-    "tmp",
-    "oregairu-11_1.txtz/metadata.opf",
-    "oregairu-11_1.txtz/images",
-    "oregairu-11_1.txtz",
-    "Science/Math",
-    "Miscellaneous",
-    "Psicology/Philosophy"
+    "tmp/oregairu-11.txtz"
   ]
 }

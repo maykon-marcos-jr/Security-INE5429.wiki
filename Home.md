@@ -1,71 +1,11 @@
-# Ementa
+# Segurança em Computação
 ---
 
-## Segurança em Aplicações
----
+**Safety x Security**
+- Ambos traduzem para _segurança_, mas apenas o 2º está ligado à Segurança da Computação
+- _Safety_ seria sobre prevenção de falhas
+- _Security_ presume um atacante
 
-### Programação Segura
----
-
-### Detecção de Falhas
----
-
-### Malware
----
-
-## Segurança em Sistemas Operacionais
----
-
-### Princípios de Controle de Acesso
----
-
-### Sistemas Confiáveis
----
-
-## Segurança em Redes Computacionais
----
-
-### Ataques
----
-
-### Defesas
----
-
-## Princípios de Criptografia
----
-
-### Criptografia Simétrica
----
-
-### Criptografia Assimétrica
----
-
-### Integridade de Dados
----
-
-## Protocolos de Autenticação
----
-
-### Infraestrutura de Chave Pública e Aplicações
----
-
-#### X.509
----
-
-#### OpenPGP
----
-
-#### SPKI
----
-
-#### IBE
----
-
-### Protocolos Criptográficos
----
-
-#### S/Mime
----
-
-#### IPSec
----
+Segurança em Computação estuda como os sistemas computacionais se comportam na presença de um adversário com intenção de violar .
+- Esse adversário tenta achar formas de comportamento não esperado que levam o sistema a falhar ou transparecer informações que não deveriam transparecer
+- Essas falhas podem ser exploradas subvertendo a segurança.
