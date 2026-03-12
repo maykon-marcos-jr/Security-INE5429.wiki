@@ -1,0 +1,9 @@
+{
+  "pinned": [
+    "app:open-settings",
+    "css-editor:open-quick-switcher",
+    "theme:toggle-light-dark",
+    "app:switch-vault",
+    "app:open-another-vault"
+  ]
+}

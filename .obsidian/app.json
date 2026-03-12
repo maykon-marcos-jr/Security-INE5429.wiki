@@ -1,0 +1,31 @@
+{
+  "showUnsupportedFiles": true,
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./.att",
+  "promptDelete": false,
+  "livePreview": true,
+  "useTab": false,
+  "mobileToolbarCommands": [
+    "editor:undo",
+    "editor:redo",
+    "editor:move-caret-left",
+    "editor:move-caret-right",
+    "editor:paste",
+    "editor:swap-line-up",
+    "editor:swap-line-down",
+    "editor:add-cursor-above",
+    "editor:move-caret-up",
+    "editor:add-cursor-below",
+    "editor:move-caret-down",
+    "editor:indent-list",
+    "editor:unindent-list",
+    "editor:configure-toolbar"
+  ],
+  "propertiesInDocument": "visible",
+  "strictLineBreaks": true,
+  "showInlineTitle": false,
+  "vimMode": false,
+  "focusNewTab": false,
+  "useMarkdownLinks": true
+}

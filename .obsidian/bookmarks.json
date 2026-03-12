@@ -1,0 +1,193 @@
+{
+  "items": [
+    {
+      "type": "graph",
+      "ctime": 1761943252329,
+      "title": "All",
+      "options": {
+        "collapse-filter": false,
+        "search": "",
+        "showTags": true,
+        "showAttachments": true,
+        "hideUnresolved": false,
+        "showOrphans": true,
+        "collapse-color-groups": true,
+        "colorGroups": [
+          {
+            "query": "path:Japanese  ",
+            "color": {
+              "a": 1,
+              "rgb": 14701138
+            }
+          },
+          {
+            "query": "path:Science  ",
+            "color": {
+              "a": 1,
+              "rgb": 14725458
+            }
+          }
+        ],
+        "collapse-display": true,
+        "showArrow": true,
+        "textFadeMultiplier": -0.7,
+        "nodeSizeMultiplier": 1.27395833333333,
+        "lineSizeMultiplier": 5,
+        "collapse-forces": true,
+        "centerStrength": 0,
+        "repelStrength": 0,
+        "linkStrength": 1,
+        "linkDistance": 250,
+        "scale": 0.7947214832364364,
+        "close": true
+      }
+    },
+    {
+      "type": "graph",
+      "ctime": 1761943218540,
+      "title": "Existing",
+      "options": {
+        "collapse-filter": false,
+        "search": "",
+        "showTags": true,
+        "showAttachments": true,
+        "hideUnresolved": true,
+        "showOrphans": true,
+        "collapse-color-groups": true,
+        "colorGroups": [
+          {
+            "query": "path:Japanese  ",
+            "color": {
+              "a": 1,
+              "rgb": 14701138
+            }
+          },
+          {
+            "query": "path:Science  ",
+            "color": {
+              "a": 1,
+              "rgb": 14725458
+            }
+          }
+        ],
+        "collapse-display": true,
+        "showArrow": true,
+        "textFadeMultiplier": -0.7,
+        "nodeSizeMultiplier": 1.27395833333333,
+        "lineSizeMultiplier": 5,
+        "collapse-forces": true,
+        "centerStrength": 0,
+        "repelStrength": 0,
+        "linkStrength": 1,
+        "linkDistance": 250,
+        "scale": 0.7947214832364364,
+        "close": true
+      }
+    },
+    {
+      "type": "graph",
+      "ctime": 1772311768577,
+      "title": "Psicology",
+      "options": {
+        "collapse-filter": false,
+        "search": "path:Psicology ",
+        "showTags": false,
+        "showAttachments": true,
+        "hideUnresolved": false,
+        "showOrphans": true,
+        "collapse-color-groups": false,
+        "colorGroups": [
+          {
+            "query": "tag:#Productivity  ",
+            "color": {
+              "a": 1,
+              "rgb": 14701138
+            }
+          },
+          {
+            "query": "tag:#Psicology ",
+            "color": {
+              "a": 1,
+              "rgb": 14725458
+            }
+          },
+          {
+            "query": "path:Psicology/Philosophy  ",
+            "color": {
+              "a": 1,
+              "rgb": 11657298
+            }
+          },
+          {
+            "query": "tag:#Biology  ",
+            "color": {
+              "a": 1,
+              "rgb": 5431378
+            }
+          }
+        ],
+        "collapse-display": false,
+        "showArrow": true,
+        "textFadeMultiplier": -0.7,
+        "nodeSizeMultiplier": 1.27395833333333,
+        "lineSizeMultiplier": 3.15860295113036,
+        "collapse-forces": true,
+        "centerStrength": 0.162785975362123,
+        "repelStrength": 13.7471233247597,
+        "linkStrength": 1,
+        "linkDistance": 100,
+        "scale": 0.5298143306938526,
+        "close": false
+      }
+    },
+    {
+      "type": "graph",
+      "ctime": 1772310075192,
+      "title": "Science",
+      "options": {
+        "collapse-filter": false,
+        "search": "tag:#Science  ",
+        "showTags": false,
+        "showAttachments": true,
+        "hideUnresolved": false,
+        "showOrphans": true,
+        "collapse-color-groups": false,
+        "colorGroups": [
+          {
+            "query": "tag:#Math  ",
+            "color": {
+              "a": 1,
+              "rgb": 14701138
+            }
+          },
+          {
+            "query": "tag:#Computation",
+            "color": {
+              "a": 1,
+              "rgb": 14725458
+            }
+          },
+          {
+            "query": "tag:#Physics  ",
+            "color": {
+              "a": 1,
+              "rgb": 11657298
+            }
+          }
+        ],
+        "collapse-display": false,
+        "showArrow": true,
+        "textFadeMultiplier": -0.7,
+        "nodeSizeMultiplier": 1.27395833333333,
+        "lineSizeMultiplier": 5,
+        "collapse-forces": true,
+        "centerStrength": 0,
+        "repelStrength": 0,
+        "linkStrength": 1,
+        "linkDistance": 250,
+        "scale": 0.7947214832364364,
+        "close": true
+      }
+    }
+  ]
+}

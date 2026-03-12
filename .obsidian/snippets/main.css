@@ -1,0 +1,60 @@
+.theme-dark {
+  --background-primary: #000000;
+  --background-secondary: #141414;
+  --background-primary-alt: #282828;
+  --background-secondary-alt: #3c3c3c;
+  
+  --background-modifier-border: #008a02;
+  --background-modifier-border-hover: #00ff00;
+  --background-modifier-border-focus: #aeff00;
+  
+  --background-modifier-normal: #212121;
+  --background-modifier-hover: #323232;
+  --background-modifier-active-hover: #008500;
+  
+  --interactive-normal: #050505;
+  --interactive-hover: #141414;
+  --interactive-accent: #0a0a0a;
+  --interactive-accent-hover: #0f0f0f;
+  
+  --text-normal: #ff0000;
+  --bold-color: #ffffff;
+  --italic-color: #ffff00;
+  --text-on-accent: #dc0000;
+  --text-accent: #00b400;
+  --text-hover: #960000;
+  --text-accent-hover: #00ff00;
+
+  --text-selection: #004b00;
+  --text-highlight-fg: #00ff00;
+  --text-highlight-bg: #460101;
+
+  --link-unresolved-opacity: 0.8;
+  --link-unresolved-color: #00b400;
+  --link-unresolved-decoration-color: #00b400;
+  
+  --tag-background-hover: #262626;
+  --code-background: #2c2c2c;
+  --caret-color: #ffffff;
+  
+  --h1-color: #ff7700;
+  --h2-color: yellow;
+  --h3-color: #d76074;
+  --h4-color: purple;
+  --h5-color: blue;
+  --h6-color: #00fbff;
+}
+
+.is-mobile {
+    /* Because movile uses it as accent color bg
+    */
+  --background-modifier-border: #000000
+}
+
+.search-result-file-matched-text {
+    color: var(--text-highlight-fg) !important;
+}
+/* Keep highlight/marks the same between viewer and editor. */
+.cm-highlight {
+    color: var(--text-highlight-fg) !important;
+}

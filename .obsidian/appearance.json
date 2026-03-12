@@ -1,0 +1,15 @@
+{
+  "cssTheme": "",
+  "theme": "obsidian",
+  "interfaceFontFamily": "Liberation Mono,UbuntuMono Nerd Font Propo",
+  "textFontFamily": "UbuntuMono Nerd Font,Liberation Mono",
+  "monospaceFontFamily": "UbuntuMono Nerd Font Mono,DejaVu Sans Mono",
+  "accentColor": "#00ff00",
+  "enabledCssSnippets": [
+    "main"
+  ],
+  "showRibbon": false,
+  "showViewHeader": false,
+  "baseFontSize": 16,
+  "baseFontSizeAction": false
+}
