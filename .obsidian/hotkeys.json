@@ -51,7 +51,15 @@
     }
   ],
   "editor:toggle-checklist-status": [],
-  "markdown:toggle-preview": [],
+  "markdown:toggle-preview": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "V"
+    }
+  ],
   "editor:swap-line-up": [
     {
       "modifiers": [
