@@ -1,54 +1,54 @@
 .theme-dark {
-  --background-primary: #000000;
-  --background-secondary: #141414;
-  --background-primary-alt: #282828;
-  --background-secondary-alt: #3c3c3c;
+  --background-primary: black;
+  --background-secondary: #0a0f00;
+  --background-primary-alt: #141414;
+  --background-secondary-alt: #0f0a00;
   
-  --background-modifier-border: #008a02;
-  --background-modifier-border-hover: #00ff00;
-  --background-modifier-border-focus: #aeff00;
-  
-  --background-modifier-normal: #212121;
-  --background-modifier-hover: #323232;
-  --background-modifier-active-hover: #008500;
-  
-  --interactive-normal: #050505;
-  --interactive-hover: #141414;
+  --interactive-normal: #141e14;
+  --interactive-hover: #1e1414;
   --interactive-accent: #0a0a0a;
   --interactive-accent-hover: #0f0f0f;
   
-  --text-normal: #ff0000;
-  --bold-color: #ffffff;
-  --italic-color: #ffff00;
-  --text-on-accent: #dc0000;
-  --text-accent: #00b400;
-  --text-hover: #960000;
+  --tag-background: #32001e;
+  --tag-background-hover: #282828;
+  --code-background: #001400;
+  
+  --background-modifier-normal: #191919;
+  --background-modifier-hover: #323232;
+  --background-modifier-active-hover: #008500;
+  
+  --background-modifier-border: #64ff64;
+  --background-modifier-border-hover: #966400;
+  --background-modifier-border-focus: #aeff00;
+  
+  --text-normal: #ffd264;
+  --bold-color: #ffc832;
+  --italic-color: #ffc832;
+  --text-on-accent: #ffff00;
+  --text-accent: #649600;
+  --text-hover: #64c800;
   --text-accent-hover: #00ff00;
 
   --text-selection: #004b00;
-  --text-highlight-fg: #00ff00;
-  --text-highlight-bg: #460101;
+  --text-highlight-fg: #96c800;
+  --text-highlight-bg: #320101;
 
   --link-unresolved-opacity: 0.8;
-  --link-unresolved-color: #00b400;
+  --link-unresolved-color: #009600;
   --link-unresolved-decoration-color: #00b400;
   
-  --tag-background-hover: #262626;
-  --code-background: #2c2c2c;
-  --caret-color: #ffffff;
-  
-  --h1-color: #ff7700;
-  --h2-color: yellow;
-  --h3-color: #d76074;
-  --h4-color: purple;
-  --h5-color: blue;
-  --h6-color: #00fbff;
+  --caret-color: white;
+  --h1-color: #ea2524;
+  --h2-color: #ff6400;
+  --h3-color: yellow;
+  --h4-color: turquoise;
+  --h5-color: purple;
 }
 
 .is-mobile {
     /* Because movile uses it as accent color bg
     */
-  --background-modifier-border: #000000
+  --background-modifier-border: black
 }
 
 .search-result-file-matched-text {

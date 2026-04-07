@@ -27,5 +27,13 @@
   "showInlineTitle": false,
   "vimMode": false,
   "focusNewTab": false,
-  "useMarkdownLinks": true
+  "useMarkdownLinks": true,
+  "pdfExportSettings": {
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "showLineNumber": false,
+  "readableLineLength": true
 }
