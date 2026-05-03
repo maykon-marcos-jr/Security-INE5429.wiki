@@ -22,6 +22,7 @@ Na prática, usam-se geradores de números pseudo-aleatórios (PRNG)
 Não é um gerador seguro para uso criptográfico
 - $\large X_{n+1} = (a \cdot X_n + c) \mod m$.
     - módulo $m$, multiplicador $a$, incremento $c$ e semente inicial $X_0$ ($0 \leq X_n < m$)
+    - Por vezes executado iterativamente, com cada rodada `n` gerando um bit (normalmente usando o seu _LSB_)  do número final
 - Dependente na boa escolha de parâmetros
     - $m$ deve ser grande para produzir uma longa série de números
         - próximo ou igual a $2^{31}$.
@@ -30,6 +31,16 @@ Não é um gerador seguro para uso criptográfico
     - deve gerar todos os números entre 0 e m-1 antes de repetir
     - a sequência gerada deve parecer aleatória
     - a função deve ser eficiente
+# BBS:
+Blum Blum Shub:
+- O Algoritmo BBS se baseia em propriedades da teoria dos números e na dificuldade computacional de fatorar grandes números compostos.
+- A principal ideia é utilizar a seguinte equação de recorrência:
+  - $X_{n+1} = X_n^2 \mod M$
+
+  - onde $M = p \cdot q$,
+  - sendo p e q dois números primos grandes congruentes a 3 módulo 4.
+- O gerador é executado iterativamente
+- a cada passo, extrai-se apenas um bit (como a paridade de $X_{n+1}$ ou seu bit menos significativo) para compor, bit a bit, o número pseudo-aleatório final.
 # CSPRNG
 ---
 ___Cryptographically Secure Pseudo-Random Number Generator___:
