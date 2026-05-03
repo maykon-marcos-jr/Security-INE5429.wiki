@@ -54,7 +54,7 @@ Aritmética Modular:
     - $a \cdot x \equiv 1 \mod n$.
     - chamado também de $\dfrac{1}{a}$ ou $a^{-1}$.
     - Nem todo número possui inversa multiplicativa
-        - _a_ só é inversível em $\mathbb{Z}_n \iff mdc(a, n) = 1$. 
+        - _a_ só é inversível em $\mathbb{Z}_n \iff mdc(a, n) = 1$.
 - __Grupo Multiplicativo__:
     - $\mathbb{Z}_n^* = \set{a \in \mathbb{Z}_n \land mdc(a, n) = 1}$.
     - Ou seja, um inteiro entre 1 e $n$ que seja relativamente primo de $n$.
@@ -105,22 +105,22 @@ def gcd_extended(a, b):
     y0 = 0
     x1 = 0
     y1 = 1
-    
+
     while b > 0:
         q = a // b
         r = a % b
-        
+
         a = b
         b = r
-        
+
         tmp = x1
         x1 = x0  - (q * x1)
         x0 = x1
-        
+
         tmp = y1
         y1 = y0  - (q * y1)
         y0 = y1
-    
+
     # mdc, x, y
     return a, x0, y0
 ```
@@ -150,22 +150,28 @@ Baseia-se no Teorema de Fermat, verificando-o várias vezes para aumentar a conf
     - Eficiente
     - Nunca responde “composto” se for primo
     - Mas pode responder “primo” e ser composto
+- A principal ideia é que, dado um número ímpar n ele pode ser representado como:
+  - $n-1 = 2^k \cdot m$
+  - onde m é um número ímpar e k é o número de vezes que 2 divide n-1.
 - Executa-se o próprio Miller-Rabin várias vezes, com várias bases ("a") diferentes, para aumentar a segurança
     - Se n for composto, a maioria das bases entre 1 e $n-1$ falhariam.
 
 ```python
-def miller_rabin(n):
+def miller_rabin(a: int, n: int):
     m = n - 1
     k = 0
-    while m & 1:
-        m /= 2
+    while m % 2 == 0:
+        m = m >> 1
         k += 1
-    # random number 1 < a < n-1
-    a = rand(1, n-1)
+
+    x = (a**m) % n
+    if (x == 1) or (x == n-1):
+        return "Provavelmente Primo"
     if ((a**m) % n) == 1:
         return "Provavelmente Primo"
     for i in range(0, k):
-        if (a**(m*(2**i)) % n) == n-1:
+        x = m*(2**i)
+        if (a**x) % n == n-1:
             return "Provavelmente Primo"
     return "Composto"
 ```
