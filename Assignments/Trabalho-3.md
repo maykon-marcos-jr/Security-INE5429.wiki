@@ -6,7 +6,7 @@ Pergunta:
 - Explique brevemente os algoritmos que você escreveu na atividade VPL - RNG e inclua as referencias que você utilizou para a escrita do algoritmo.
 
 Ambos os algoritmos foram implementados como pedido, usando a modificação de sempre coletar apenas o LSB das iterações para comprar a string binária do número aleatório.
-- As funções para cada algoritmo foram implementadas diretamente com um carater iterativo, com o número de bits desejados sendo um dos parâmetros
+- As funções para cada algoritmo foram implementadas diretamente com um caráter iterativo, com o número de bits desejados sendo um dos parâmetros
 - Os parâmetros fixos estipulados são definidos na função que chama ambos os algoritmos, não nos algoritmos em si (favorecendo a reutilização)
 
 Nenhuma referência foi usada além da própria descrição do trabalho e conhecimentos prévios de python.
@@ -90,7 +90,7 @@ Mesmo sabendo 2 ou 3 entradas seguidas, a aplicação de módulo no quadrado imp
 ## Questão 6
 ---
 Pergunta:
-- Sobre os algoritmos  LCG e BBS.
+- Sobre os algoritmos LCG e BBS.
 - Que melhorias foram identificadas para esses algoritmos?
 - Quais os riscos/vetores de ataque atuais foram identificados para os algoritmos?
 
@@ -101,7 +101,7 @@ LCG:
 BBS
 - Como melhoria, a principal também é a escolha criteriosa de parâmetros (primos grandes e congruentes a 3 mod 4; semente coprima de m, etc...) e a combinação com outros geradores de números aleatórios
 - Entre os riscos, o maior está na descoberta da semente inicial e o módulo, permitindo refazer todos os passos; mesmo o reuso da semente poderia permitir uma estimativa de m
-
+---
 # Bloco 2
 ---
 ## Questão 7
@@ -117,7 +117,7 @@ Os algoritmos foram implementados seguindo as descrições nos slides e, para o 
 
 Divergência nos algoritmos:
 - Na própria descrição do trabalho havia um exemplo (2 561) onde os algoritmos divergiam
-- O critério usado é que, a menos que se 1 dos algoritmos diz que é composto, então é composto.
+- O critério usado é que, se 1 dos algoritmos diz que é composto, então é composto.
 - Ambos os algoritmos servem de prova de não-primalidade, então se qualquer 1 deles afirme que é um número composto, esse estará certo.
 
 
@@ -130,8 +130,8 @@ Pergunta:
 Esses são os números de Carmichael:
 - Um número composto, sem que nenhum dos primos que o fatoram se repita e tal que:
     - para qualquer primo p que divida o número de Carmichael C, (p-1) divide (C-1).
-    - Portanto, ele é um falso positivo para o Teorema Fermat desde que a base seja coprima do número. 
-- Referência: https://mathcenter.oxford.emory.edu/site/math125/carmichaelNumbers/
+    - Portanto, ele é um falso positivo para o Teorema Fermat desde que a base seja coprima do número.
+- Referência: https://mathcenter.oxford.emory.edu/site/math125/carmichaelNumbers/.
 
 
 ## Questão 9
@@ -142,13 +142,14 @@ Pergunta:
 - Se um sistema exige altíssima precisão criptográfica, quantas bases (ou iterações) geralmente são recomendadas para se ter certeza virtual de que um número é primo?
 
 Para o teste baseado no Pequeno Teorema de Fermat:
-- Um composto não especial, várias bases detectarão o erro
+- Um composto não especial, várias bases detectarão o erro.
 - Mas existem os números de Carmichael, que passam para todas as bases coprimas
 - Ou seja, a taxa de erro não decai garantidamente.
 
 Já o Teste de Miller-Rabin tem uma garantia forte:
 - Para qualquer número composto ímpar n: no máximo 1/4 das bases serão falsos positivos.
-- Ou seja, após 'k' iterações com bases diferentes e independentes a probabilidade decai exponencialmente ((1/4)^2).
+    - Referência: https://kconrad.math.uconn.edu/blurbs/ugradnumthy/millerrabin.pdf.
+- Ou seja, após 'k' iterações com bases diferentes e independentes a probabilidade decai exponencialmente ((1/4)^k).
 - O NIST recomenda pelo menos 25 iterações do Miller Rabin para segurança.
     - https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/Archived/FIPS%20140-3%20IG%20%5B2024-12-20%5D.pdf
 
