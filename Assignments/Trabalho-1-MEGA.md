@@ -1,20 +1,24 @@
-Universidade Federal de Santa Catarina
+<div class="LOGOs" style="text-align: center; display: flex; margin: 0 0; gap: 60px;">
+  <div class="image-container">
+    <img src="Assignments/images/UFSC.png" alt="UFSC" style="flex: 1;width: 100%;   height: 150px;">
+  </div>
+  <div>
+    <p>Universidade Federal de Santa Catarina<br>Centro Tecnológico<br>Departamento de Informática e Estatística<br>Ciência da Computação<br>INE5429 - Segurança em Computação</p>
+  </div>
+  <div class="image-container">
+    <img src="Assignments/images/CTC.png" alt="CTC" style="flex: 1;width: 100%;   height: 150px;">
+  </div>
+</div>
 
-Centro Tecnológico
+<div>
+    <h1 style="text-align: center">Análise de Segurança sobre a Plataforma de Nuvem Pessoal MEGA</h1>
+    <p style="text-align: center"> Maykon Marcos Junior</p>
+</div>
 
-Departamento de Informática e Estatística
+<div style="page-break-after: always;">
+    <p style="text-align: center">Florianópolis<br>2026</p>
+</div>
 
-Ciência da Computação
-
-INE5429-07208 - Segurança em Computação
-
-# Análise de Segurança sobre a Plataforma de Nuvem Pessoal MEGA
-
-Nome: Maykon Marcos Junior
-
-Florianópolis
-
-2026
 
 ## 1.0 - Introdução
 
