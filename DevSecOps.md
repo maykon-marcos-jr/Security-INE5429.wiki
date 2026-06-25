@@ -2,6 +2,8 @@
 aliases:
   - Programação Segura
 ---
+
+![](Assignments/images/P00.png)
 DevSecOps é cultura, não ferramenta.
 - É sobre incluir segurança desde o primeiro commit.
 - Meta: “Build Secure by Design, Deliver Secure by Default”.
@@ -12,23 +14,26 @@ DevSecOps é cultura, não ferramenta.
     - Em vez de depender de alguém lembrando de revisar permissões, a política está no código.
 - Em DevSecOps, cada estágio inclui validações automáticas:
     - Code → análise estática (SAST)
-        - SAST (Static Application Security Testing):
-        - analisa código-fonte sem executá-lo
+        - SAST (Static Application Security Testing): White Box, analisa código-fonte sem executá-lo, procurando padrões perigosos como SQL injection, path traversal, deserialização insegura e uso de APIs depreciadas.
+            - Acontece no PR (pull request) ou no commit, antes de qualquer build.
         - ex.: SonarQube, CodeQL.
     - Build → SCA e SBOM
         - SBOM (Software Bill of Materials):
-            - lista formal de componentes e versões usadas no software.
+            - inventário/lista formal de componentes (dependências) e versões usadas no software.
             - Essencial para detectar vulnerabilidades e dependências inseguras.
         - SCA (Software Composition Analysis):
-            - verifica vulnerabilidades em dependências.
+            - verifica vulnerabilidades em dependências (listadas no SBOM).
+            - prática de analisar a composição do software para entender quais componentes, bibliotecas, pacotes e dependências afetam a aplicação.
     - Test → DAST
-        - DAST (Dynamic Application Security Testing):
-        - analisa a aplicação em execução
+        - DAST (Dynamic Application Security Testing): Black Box, analisa a aplicação em execução, simulando um atacante externo.
+            - Envia payloads maliciosos via HTTP e analisa as respostas.
+            - Verifica também um limite de tentativas de senha para DDoS
         - ex.: OWASP ZAP, Burp.
     - Deploy → configuração segura (IaC)
     - Monitor → detecção e resposta contínua.
 - Conceito-chave: Cada etapa do pipeline pode incluir checagens automáticas de segurança.
-    - IAST (Interactive): combina SAST e DAST dentro do ambiente de execução.
+    - IAST (Interactive): Gray Box, funciona como um _agente instrumentado dentro da aplicação_ durante os testes funcionais.
+    - Em vez de atacar de fora (DAST) ou ler código estático (SAST), o IAST observa o fluxo de dados em tempo real enquanto os testes rodam.
 
 Segurança é um processo contínuo de melhoria
 - “A segurança perfeita dura até o próximo commit.”
@@ -62,6 +67,9 @@ ___TTP___'s – Técnicas, Táticas e Procedimentos.
     - phishing kits
     - prompt injection
 
+Em APIs, duas falhas importantes são:
+- ___BOLA — Broken Object Level Authorization___: ocorre quando a API não valida se o usuário autenticado tem autorização para acessar um objeto específico.
+- ___IDOR — Insecure Direct Object Reference___: ocorre quando a aplicação expõe uma referência direta, como um ID, e permite que o usuário altere essa referência para acessar outro objeto.
 # Espancamento Técnico: Separação entre Dados e Comandos
 ---
 _Origem de muitos ataques_: tratar dados como comandos.
